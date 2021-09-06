@@ -4,4 +4,4 @@ This project aims to recreate the compute unit present in AMD's Radeon RX6000 se
 
 To understand more see the below links - 
 
-- Files
+- [Files](https://github.com/IEEE-NITK/RDNA2-Compute-Unit/wiki/Files)
